@@ -1,36 +1,111 @@
-# CẤU TRÚC DỮ LIỆU VÀ GIẢI THUẬT (211131)
+Cấu trúc dữ liệu và Giải thuật (211131)
 
-- **Họ tên:** ĐÀO ANH KHOA
-- **MSV:** 12425035
-- **Lớp:** 124251
+Họ tên: ĐÀO ANH KHOA
 
-## 1. Cấu trúc thư mục
+MSV: 12425035
 
-Repository lưu trữ bài tập thực hành và bài kiểm tra học phần Cấu trúc dữ liệu và Giải thuật:
+Lớp: 10125N.1 / 10125O.1
 
-- `chuong1_gioithieu/` — Chương 1: Giới thiệu tổng quan
-- `chuong2_phantichgiaithuat/` — Chương 2: Phân tích giải thuật
-- `chuong3_dequy/` — Chương 3 (Buổi 01): Đệ quy (17/18 bài)
-- `chuong4_mangvadachsachlienket/` — Chương 4 (Buổi 02): Mảng và Danh sách liên kết (17 bài: Bài 1–5 & TH07–TH18)
-- `chuong5_nganxep_hangdoi/` — Chương 5: Ngăn xếp và Hàng đợi
-- `chuon6_cay/` — Chương 6: Cây
-- `chuong7_xapxep/` — Chương 7: Sắp xếp
-- `chuong8_timkiem/` — Chương 8: Tìm kiếm
-- `BaiThiGHP/` — Bài thi giữa học phần
+Tổng kết các buổi / nội dung đã làm
 
-## 2. Chi tiết bài đã hoàn thành
+STT
 
-### Chương 3 – Đệ quy (`chuong3_dequy`)
-- **Nhóm C1:** `Bai1C1.cs` đến `Bai5C1.cs`
-- **Nhóm C2:** `Bai1C2.cs`, `Bai2C2.cs`, `Bai4C2.cs`, `Bai5C2.cs` *(trống `Bai3C2.cs`)*
-- **Nhóm C3:** `Bai1C3.cs` đến `Bai8C3.cs`
+Nội dung / Buổi học
 
-### Chương 4 – Mảng và Danh sách liên kết (`chuong4_mangvadachsachlienket`)
-- **Bài tập áp dụng:** `Bai1.cs` (Mảng một chiều), `Bai2.cs` (Quản lý nhân viên), `Bai3.cs` (Ma trận vuông), `Bai4.cs` (DSLK đơn cơ bản), `Bai5.cs` (DSLK đơn nâng cao)
-- **Bài tập tự thực hành:** `TH07.cs` đến `TH18.cs` (Nhiệt độ, Thống kê từ, Xử lý số nguyên, Ma trận xoắn ốc, Ma trận đặc biệt, Minesweeper, Đảo ngược DSLK, Gộp 2 DSLK tăng dần, Phát hiện chu trình, Lịch sử duyệt web, Playlist nhạc, Hệ thống đặt hàng)
+Thư mục / Tài liệu
 
-## 3. Cách chạy chương trình
+Trạng thái
 
-1. Mở file `.slnx` hoặc `.csproj` trong từng thư mục bài học bằng **Visual Studio**.
-2. Nhấn **Ctrl + F5** để chạy chương trình console.
-3. Chọn bài cần chạy qua menu hiển thị trên màn hình (hoặc bỏ chú thích `//` tại hàm `BaiX.Chay()` tương ứng trong `Program.cs`).
+1
+
+Buổi 01 – Giới thiệu
+
+chuong1_gioithieu
+
+Đã hoàn thành
+
+2
+
+Buổi 02 – Phân tích giải thuật
+
+chuong2_phantichgiaithuat
+
+Đã hoàn thành
+
+3
+
+Buổi 03 – Đệ quy
+
+chuong3_dequy
+
+Đã hoàn thành
+
+4
+
+Buổi 04 – Mảng và Danh sách liên kết
+
+chuong4_mangvadachsachlienket
+
+Đã hoàn thành
+
+5
+
+Buổi 05 – Ngăn xếp và Hàng đợi
+
+chuong5_nganxep_hangdoi
+
+Đã hoàn thành
+
+6
+
+Buổi 06 – Cây
+
+chuong6_cay
+
+Đã hoàn thành
+
+7
+
+Buổi 07 – Sắp xếp
+
+chuong7_xapxep
+
+Đã hoàn thành
+
+8
+
+Buổi 08 – Tìm kiếm
+
+chuong8_timkiem
+
+Đã hoàn thành
+
+9
+
+Bài thi giữa học phần & tài liệu bổ sung
+
+BaiThiGHP, BaiLam_12425035_KT_124251.pdf
+
+Đã hoàn thành
+
+Chi tiết từng buổi / phần
+
+Buổi 1 (chuong1_gioithieu): Đã hoàn thành.
+
+Buổi 2 (chuong2_phantichgiaithuat): Đã hoàn thành.
+
+Buổi 3 (chuong3_dequy): Đã hoàn thành (Bai1C1–Bai5C1, Bai1C2, Bai2C2, Bai4C2, Bai5C2, Bai1C3–Bai8C3).
+
+Buổi 4 (chuong4_mangvadachsachlienket): Đã hoàn thành (Bai1–Bai5, TH07–TH18).
+
+Buổi 5 (chuong5_nganxep_hangdoi): Đã hoàn thành.
+
+Buổi 6 (chuong6_cay): Đã hoàn thành.
+
+Buổi 7 (chuong7_xapxep): Đã hoàn thành.
+
+Buổi 8 (chuong8_timkiem): Đã hoàn thành.
+
+Cách chạy chung
+
+Mở project tương ứng bằng Visual Studio và chạy chương trình (Ctrl + F5), hoặc chạy bằng lệnh dotnet run tại thư mục dự án.
