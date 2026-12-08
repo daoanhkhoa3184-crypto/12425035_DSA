@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <RootNamespace>Buoi3_Stack_Queue</RootNamespace>
+    <AssemblyName>Buoi03_Stack_Queue</AssemblyName>
+  </PropertyGroup>
+
+</Project>
